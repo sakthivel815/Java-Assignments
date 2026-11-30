@@ -6,8 +6,6 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.Scanner;
 
-
-
 public class EmployeeManagement {
 
     String create = "create table employee("
@@ -113,6 +111,7 @@ public class EmployeeManagement {
             }
 
         } while (choice != 0);
+        sc.close();
     }
 }
 
