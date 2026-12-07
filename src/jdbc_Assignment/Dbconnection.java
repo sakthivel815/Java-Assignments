@@ -25,10 +25,3 @@ public class Dbconnection {
 		
 }
 
-//		public static void main(String args[]) {
-//			
-//			Dbconnection dbconnection=new Dbconnection();
-//			System.out.println(dbconnection.dbconnection());
-//		}
-//}
-
