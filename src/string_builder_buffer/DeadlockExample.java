@@ -6,7 +6,6 @@ public class DeadlockExample {
         String resource1 = "Resource 1";
         String resource2 = "Resource 2";
 
-        // Thread 1
         Thread t1 = new Thread(() -> {
             synchronized (resource1) {
                 System.out.println("Thread 1 locked Resource 1");
@@ -17,13 +16,11 @@ public class DeadlockExample {
                     e.printStackTrace();
                 }
                 synchronized (resource2) {
-
                     System.out.println("Thread 1 locked Resource 2");
                 }
             }
         });
 
-        // Thread 2
         Thread t2 = new Thread(() -> {
             synchronized (resource2) {
                 System.out.println("Thread 2 locked Resource 2");
